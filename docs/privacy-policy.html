@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — RoutineSelf GS</title>
+  <style>
+    :root {
+      --bg: #fdf8f6;
+      --card: #ffffff;
+      --border: #f0dfe3;
+      --text: #2c1f24;
+      --muted: #6f5b62;
+      --primary: #b85a72;
+      --pill-bg: #fadce3;
+      --pill-text: #5c1f31;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171114;
+        --card: #241b20;
+        --border: #3c2d34;
+        --text: #f5ebee;
+        --muted: #c6b3b9;
+        --primary: #e89ab0;
+        --pill-bg: #5d2639;
+        --pill-text: #ffd9e3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      margin: 0 0 6px;
+      font-weight: 600;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 24px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+    p, li {
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child, li:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin: 0 0 10px; }
+    a { color: var(--primary); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">RoutineSelf GS · Privacy</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 28 December 2026 · Package ID: <code>com.devvello.growstronk</code></p>
+
+    <section>
+      <h2>1. Who is responsible</h2>
+      <p>The developer of <strong>RoutineSelf GS</strong> (Devvello) is responsible for any information sent directly to us (such as closed-beta sign-up requests or support emails). RoutineSelf GS does not require an account.</p>
+      <p><strong>Contact:</strong> <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>2. What stays on your device</h2>
+      <p>RoutineSelf GS is a local-first routine, product shelf, and progress tracker. Everything you record — hair care, face care, supplements, exercise schedules, daily logs, product inventory, measurements, notes, and progress photos or videos — stays in app-private storage on your device.</p>
+      <p><strong>The developer does not receive, view, collect, sell, or share your in-app data.</strong> The app contains no analytics, no ad SDKs, no tracking, and no AI recommendations.</p>
+    </section>
+
+    <section>
+      <h2>3. Health- and wellness-related records</h2>
+      <p>Hair, skin, supplement, and exercise logs may be considered health-related or consumer health data under UK/EU GDPR and US state privacy laws. The developer does not process this data. RoutineSelf GS is a personal scheduling and logging tool only and does not offer medical advice.</p>
+    </section>
+
+    <section>
+      <h2>4. App lock &amp; encryption</h2>
+      <p>You can optionally lock the app with a PIN and device biometrics (fingerprint or face via Android Keystore). When App Lock is turned on, your database and stored media are encrypted on disk with XChaCha20-Poly1305. If you forget your PIN and biometrics are unavailable, the developer cannot recover your data without a backup you saved earlier.</p>
+    </section>
+
+    <section>
+      <h2>5. Optional permissions</h2>
+      <ul>
+        <li><strong>Camera:</strong> Used only when you take a progress photo or add a product photo. Photos stay in app-private storage unless you choose to export or sync.</li>
+        <li><strong>Calendar:</strong> Used only if you opt into Google Calendar sync in Settings. Copies scheduled routine names and times for the next 30 days to your chosen calendar on device; synced events can be removed from Settings at any time.</li>
+        <li><strong>Notifications &amp; Exact Alarms:</strong> Used on device for routine reminders and low-stock alerts.</li>
+        <li><strong>Biometrics:</strong> Used on device only when biometric unlock is enabled.</li>
+        <li><strong>Network:</strong> Used only when you trigger optional barcode lookup, open a saved shop link, or enable Drive sync.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Optional backups &amp; third-party lookups</h2>
+      <ul>
+        <li><strong>Encrypted <code>.gsbackup</code> archives:</strong> Optional and manual, encrypted on device with your passphrase (Argon2id + XChaCha20-Poly1305). Android Auto Backup is disabled.</li>
+        <li><strong>Barcode lookup:</strong> Optional. Sends only the typed barcode to Open Beauty Facts (<code>world.openbeautyfacts.org</code>) to retrieve the product name.</li>
+        <li><strong>Google Drive sync:</strong> Optional and off by default. Stores only encrypted change files in your hidden Drive app-data folder; the app cannot access your other Drive files.</li>
+        <li><strong>Shop links:</strong> Opening a saved link takes you to that store in your browser under its own privacy policy.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Closed Beta sign-up &amp; support emails</h2>
+      <p>During Closed Testing on Google Play, testers join via a curated email list. If you request beta access or email <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a>, your email address is used solely to grant Google Play beta access and respond to your feedback. We never sell or share tester emails. Email us at any time to be removed and have your messages deleted.</p>
+    </section>
+
+    <section>
+      <h2>8. Your rights &amp; data deletion</h2>
+      <p>In-app records remain on your device until you edit them, tap <strong>Settings &rarr; Delete all data</strong>, clear app storage, or uninstall the app. Under UK/EU GDPR and US privacy laws (including California CCPA/CPRA), you may request deletion of any beta-signup or support emails by contacting <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a>. We do not sell or share personal information.</p>
+    </section>
+
+    <section>
+      <h2>9. Children &amp; updates</h2>
+      <p>RoutineSelf GS is not directed at children under 16. If this policy is updated, the new version will appear here with an updated date.</p>
+    </section>
+
+    <footer>
+      RoutineSelf GS &middot; <a href="beta-signup.html">Closed Beta Sign-Up</a> &middot; <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>

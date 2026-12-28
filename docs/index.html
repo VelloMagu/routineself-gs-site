@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join the Closed Beta — RoutineSelf GS</title>
+  <style>
+    :root {
+      --bg: #fdf8f6;
+      --bg-top: #faeaef;
+      --card: #ffffff;
+      --border: #f0dfe3;
+      --text: #2c1f24;
+      --muted: #6f5b62;
+      --primary: #b85a72;
+      --primary-hover: #a14b62;
+      --pill-rose-bg: #f7d0dc;
+      --pill-rose-fg: #7a2540;
+      --pill-sage-bg: #d2e8d9;
+      --pill-sage-fg: #265038;
+      --pill-cream-bg: #efdbc0;
+      --pill-cream-fg: #6b4b24;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171114;
+        --bg-top: #2b1c23;
+        --card: #241b20;
+        --border: #3c2d34;
+        --text: #f5ebee;
+        --muted: #c6b3b9;
+        --primary: #e89ab0;
+        --primary-hover: #f2b1c3;
+        --pill-rose-bg: #5a283c;
+        --pill-rose-fg: #ffd0de;
+        --pill-sage-bg: #2b4b39;
+        --pill-sage-fg: #c4e8d0;
+        --pill-cream-bg: #4f3e29;
+        --pill-cream-fg: #f5deb8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 360px);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 44px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .hero img {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      box-shadow: 0 10px 26px rgba(92, 31, 49, 0.22);
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 34px;
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 auto 16px;
+      max-width: 520px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .pill {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+    .pill.rose { background: var(--pill-rose-bg); color: var(--pill-rose-fg); }
+    .pill.sage { background: var(--pill-sage-bg); color: var(--pill-sage-fg); }
+    .pill.cream { background: var(--pill-cream-bg); color: var(--pill-cream-fg); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      margin: 0 0 12px;
+    }
+    ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+    li:last-child { margin-bottom: 0; }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      text-align: center;
+      flex: 1 1 220px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #3a0f1e; }
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-tonal {
+      background: var(--pill-rose-bg);
+      color: var(--pill-rose-fg);
+    }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <img src="assets/icon-512.png" alt="RoutineSelf GS icon" />
+      <h1>RoutineSelf GS</h1>
+      <p class="tagline">A calm, private daily routine, product shelf, and progress tracker for Android &mdash; now in Closed Beta.</p>
+      <div class="pills">
+        <span class="pill rose">Hair &amp; Face Care</span>
+        <span class="pill sage">Supplements &amp; Exercise</span>
+        <span class="pill cream">100% On-Device &middot; No Ads</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>How to join the Android Closed Beta</h2>
+      <ol>
+        <li><strong>Request an invite:</strong> Send us the Google email address you use on the Google Play Store. We add testers to our curated Closed Testing list manually.</li>
+        <li><strong>Opt in on Google Play:</strong> Once we confirm your email is added, tap the Google Play beta opt-in link below.</li>
+        <li><strong>Install &amp; share feedback:</strong> Download <strong>RoutineSelf GS</strong> directly from Google Play and keep it installed during the 14-day beta window.</li>
+      </ol>
+      <div class="cta-row">
+        <!-- Optional: replace the mailto href with your Google Form URL if you prefer a web form -->
+        <a class="btn btn-primary" href="mailto:supportdevvello@gmail.com?subject=RoutineSelf%20GS%20Beta%20Access%20Request&body=Hi!%20Please%20add%20my%20Google%20Play%20email%20to%20the%20RoutineSelf%20GS%20Closed%20Beta%3A%0A%0AGoogle%20Play%20Email%3A%20%0ADevice%20Model%3A%20">Request Beta Access</a>
+        <a class="btn btn-tonal" href="https://play.google.com/apps/testing/com.devvello.growstronk" target="_blank" rel="noopener">Already Invited? Opt In on Play</a>
+      </div>
+      <p class="note">Your email is used only to grant Google Play Closed Testing access and respond to beta feedback. Read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>What's included in the beta</h2>
+      <ol>
+        <li><strong>Daily Routine &amp; Calendar:</strong> Organize Morning, Lunch, After dinner, and Bedtime routines across Hair, Face Care, Supplements, and Exercise, with custom drag-to-reorder and optional Google Calendar sync.</li>
+        <li><strong>Product Shelf:</strong> Track pack sizes, remaining stock, and custom buy-reminder percentages across your routines.</li>
+        <li><strong>Progress Journal:</strong> Group photos, notes, and measurements by date, compare before/after shots side-by-side, and use the fixed-angle guide camera.</li>
+        <li><strong>Private by Design:</strong> No account, no analytics, no ads, optional PIN/biometric vault encryption, and passphrase-encrypted <code>.gsbackup</code> backups.</li>
+      </ol>
+    </div>
+
+    <footer>
+      RoutineSelf GS &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
