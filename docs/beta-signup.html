@@ -140,61 +140,6 @@
       background: var(--pill-rose-bg);
       color: var(--pill-rose-fg);
     }
-    .beta-form {
-      margin-top: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .field-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .field {
-      flex: 1 1 220px;
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .field label {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .field input {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 15px;
-      font-family: inherit;
-      outline: none;
-    }
-    .field input:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(184, 90, 114, 0.16);
-    }
-    .btn {
-      cursor: pointer;
-      border: none;
-      font-family: inherit;
-    }
-    .success-banner {
-      display: none;
-      background: var(--pill-sage-bg);
-      color: var(--pill-sage-fg);
-      border-radius: 16px;
-      padding: 14px 16px;
-      font-size: 14px;
-      font-weight: 500;
-      margin-bottom: 16px;
-    }
-    .success-banner.visible {
-      display: block;
-    }
     .note {
       font-size: 13px;
       color: var(--muted);
@@ -223,36 +168,17 @@
     </div>
 
     <div class="card">
-      <div id="request-success" class="success-banner" role="status">
-        Request sent! We'll add your Google Play email to the Closed Beta list and let you know when you can opt in.
-      </div>
       <h2>How to join the Android Closed Beta</h2>
       <ol>
-        <li><strong>Request an invite:</strong> Enter the Google email address you use on the Google Play Store below. We add testers to our curated Closed Testing list manually.</li>
-        <li><strong>Opt in on Google Play:</strong> Once we confirm your email is added, tap the Google Play beta opt-in button below.</li>
-        <li><strong>Install &amp; share feedback:</strong> Download <strong>RoutineSelf GS</strong> directly from Google Play and keep it installed during the 14-day beta window.</li>
+        <li><strong>Request access:</strong> Tap <strong>Request Beta Access</strong> below and click <strong>Ask to join group</strong> using the same Google account you use on the Google Play Store.</li>
+        <li><strong>Opt in on Google Play:</strong> Once your request is approved, tap <strong>Opt In on Google Play</strong> below and click <strong>Become a tester</strong>.</li>
+        <li><strong>Install &amp; share feedback:</strong> Download <strong>RoutineSelf GS</strong> from Google Play and keep it installed during the 14-day beta window.</li>
       </ol>
-      <form class="beta-form" action="https://formsubmit.co/414a7e2f2aaed19995a32e7a1514af67" method="POST">
-        <input type="hidden" name="_subject" value="RoutineSelf GS Closed Beta Access Request" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_next" value="https://vellomagu.github.io/routineself-gs-site/?requested=1" />
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-        <div class="field-row">
-          <div class="field">
-            <label for="google-play-email">Google Play Email *</label>
-            <input id="google-play-email" name="google_play_email" type="email" required placeholder="you@gmail.com" autocomplete="email" />
-          </div>
-          <div class="field">
-            <label for="device-model">Phone Model (optional)</label>
-            <input id="device-model" name="device_model" type="text" placeholder="e.g. Pixel 8, Galaxy S24" />
-          </div>
-        </div>
-        <div class="cta-row">
-          <button class="btn btn-primary" type="submit">Request Beta Access</button>
-          <a class="btn btn-tonal" href="https://play.google.com/apps/testing/com.devvello.growstronk" target="_blank" rel="noopener">Already Invited? Opt In on Play</a>
-        </div>
-      </form>
-      <p class="note">Your email is used only to grant Google Play Closed Testing access and respond to beta feedback. Read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://groups.google.com/g/routineself-gs-beta" target="_blank" rel="noopener">1. Request Beta Access</a>
+        <a class="btn btn-tonal" href="https://play.google.com/apps/testing/com.devvello.growstronk" target="_blank" rel="noopener">2. Opt In on Google Play</a>
+      </div>
+      <p class="note">Your Google account is used only to grant Google Play Closed Testing access via the private beta group (member list is hidden). Read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
     </div>
 
     <div class="card">
@@ -269,11 +195,5 @@
       RoutineSelf GS &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="mailto:supportdevvello@gmail.com">supportdevvello@gmail.com</a>
     </footer>
   </main>
-  <script>
-    if (new URLSearchParams(window.location.search).get("requested") === "1") {
-      var banner = document.getElementById("request-success");
-      if (banner) banner.classList.add("visible");
-    }
-  </script>
 </body>
 </html>
