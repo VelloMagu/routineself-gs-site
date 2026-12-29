@@ -140,6 +140,19 @@
       background: var(--pill-rose-bg);
       color: var(--pill-rose-fg);
     }
+    .form-wrap {
+      margin-top: 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ffffff;
+    }
+    .form-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 540px;
+      border: 0;
+    }
     .note {
       font-size: 13px;
       color: var(--muted);
@@ -170,15 +183,22 @@
     <div class="card">
       <h2>How to join the Android Closed Beta</h2>
       <ol>
-        <li><strong>Request access:</strong> Tap <strong>Request Beta Access</strong> below and click <strong>Ask to join group</strong> using the same Google account you use on the Google Play Store.</li>
-        <li><strong>Opt in on Google Play:</strong> Once your request is approved, tap <strong>Opt In on Google Play</strong> below and click <strong>Become a tester</strong>.</li>
+        <li><strong>Request access:</strong> Enter the Google email address you use on the Google Play Store in the short form below.</li>
+        <li><strong>Opt in on Google Play:</strong> Once we add your email to the Closed Beta list, tap <strong>Opt In on Google Play</strong> below and click <strong>Become a tester</strong>.</li>
         <li><strong>Install &amp; share feedback:</strong> Download <strong>RoutineSelf GS</strong> from Google Play and keep it installed during the 14-day beta window.</li>
       </ol>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://groups.google.com/g/routineself-gs" target="_blank" rel="noopener">1. Request Beta Access</a>
-        <a class="btn btn-tonal" href="https://play.google.com/apps/testing/com.devvello.growstronk" target="_blank" rel="noopener">2. Opt In on Google Play</a>
+      <div class="form-wrap">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSd5t1h4l3qlys1Vf_LrUoCiTCWXJAD8XfOhl3y7tyx1gUgusg/viewform?embedded=true"
+          title="RoutineSelf GS Closed Beta Sign-Up Form"
+          loading="lazy"
+        >Loading sign-up form…</iframe>
       </div>
-      <p class="note">Your Google account is used only to grant Google Play Closed Testing access via the private beta group (member list is hidden). Read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd5t1h4l3qlys1Vf_LrUoCiTCWXJAD8XfOhl3y7tyx1gUgusg/viewform?usp=header" target="_blank" rel="noopener">Open Sign-Up Form</a>
+        <a class="btn btn-tonal" href="https://play.google.com/apps/testing/com.devvello.growstronk" target="_blank" rel="noopener">Already Invited? Opt In on Play</a>
+      </div>
+      <p class="note">Your email is used only to add you to the Google Play Closed Beta list and respond to beta feedback. Read our <a href="privacy-policy.html">Privacy Policy</a>.</p>
     </div>
 
     <div class="card">
